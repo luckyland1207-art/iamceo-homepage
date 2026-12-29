@@ -290,14 +290,16 @@ summary::-webkit-details-marker{display:none}
 .st h3{font-size:20px;margin:4px 0 4px;color:#0B1A2A}
 .st p{font-size:15px}
 .ct{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:start}
-form{background:#fff;border-radius:32px;padding:32px;display:grid;gap:14px;color:#191F28;box-shadow:0 30px 60px -30px rgba(11,26,42,.45)}
-form h3{font-size:22px}
-label{font-size:15px;font-weight:700;display:grid;gap:6px}
-input,select{font:inherit;font-size:16px;min-height:50px;border:1px solid #D1D6DB;border-radius:14px;padding:10px 14px;background:#fff;color:#191F28}
-#msg{font-size:15px;font-weight:600;color:#0F6FC6;min-height:1.4em}
+.apply{background:#fff;border-radius:32px;padding:32px;display:grid;gap:12px;color:#191F28;box-shadow:0 30px 60px -30px rgba(11,26,42,.45)}
+.apply h3{font-size:22px;margin:0}
+.apply>p{font-size:15px;color:#4E5968}
+.apply .btn{width:100%}
+.btn.line{background:#F2F4F6;color:#191F28}
+.need{margin:4px 0 0;padding:16px 18px;background:#F2F4F6;border-radius:18px;list-style:none;display:grid;gap:4px;font-size:15px;color:#4E5968}
+.need li::before{content:"· ";color:#0F6FC6;font-weight:800}
 .ways{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.ways span{background:#fff;color:#191F28;border-radius:99px;padding:10px 18px;font-size:15px;font-weight:700}
-.ways span i{font-style:normal;color:#6B7684;font-weight:600;margin-left:6px}
+.ways span,.ways a{background:#fff;color:#191F28;border-radius:99px;padding:10px 18px;font-size:15px;font-weight:700;text-decoration:none}
+.ways span i,.ways a i{font-style:normal;color:#6B7684;font-weight:600;margin-left:6px}
 @media(max-width:900px){.ct{grid-template-columns:minmax(0,1fr)}.st{grid-template-columns:minmax(0,1fr)}}
 
 /* end */
@@ -553,7 +555,7 @@ footer b{color:#fff;letter-spacing:.08em}
 <div><b>03</b><span><h3>과장하지 않아요</h3><p>‘치료’, ‘효과 보장’, ‘체형 교정’ 같은 말은 콘텐츠에 쓰지 않아요.</p></span></div>
 <div><b>04</b><span><h3>허락받고 찍어요</h3><p>손님이 나오면 촬영과 업로드 동의를 받아요.</p></span></div>
 <div><b>05</b><span><h3>채널은 대표님 것</h3><p>계정과 영상의 주인은 대표님, 우리는 관리만 해요.</p></span></div>
-<div><b>06</b><span><h3>선결제 없어요</h3><p>매달 그달 금액만 결제해요. 최소 계약 기간은 [기간 미정]이에요.</p></span></div>
+<div><b>06</b><span><h3>선결제 없어요</h3><p>매달 그달 금액만 결제해요. 계약 기간은 상담 때 함께 정해요.</p></span></div>
 <div><b>07</b><span><h3>숫자로 보고해요</h3><p>매달 실제 숫자와 담당자 실명을 공개하고, 세금계산서를 발행해요.</p></span></div>
 </div>
 </div></section>
@@ -594,22 +596,19 @@ footer b{color:#fff;letter-spacing:.08em}
 <h2>30분 통화면<br>시작할 수 있어요</h2>
 <p class="lead">샵 이야기를 듣고 맞는 주제와 상품을 함께 정해요.</p>
 <div class="st">
-<div><b>01</b><h3>무료 상담 신청</h3><p>인스타그램 DM이나 전화로 편하게 연락 주세요.</p></div>
+<div><b>01</b><h3>무료 상담 신청</h3><p>전화나 문자로 편하게 연락 주세요.</p></div>
 <div><b>02</b><h3>30분 통화</h3><p>샵과 대표님 이야기를 듣고 맞는 상품을 제안해요.</p></div>
 <div><b>03</b><h3>계약 후 시작</h3><p>계약서 확인 뒤 첫 달 금액만 결제하고 시작해요.</p></div>
 </div>
-<div class="ways"><span>인스타그램<i>계정 준비 중</i></span><span>전화<i>번호 준비 중</i></span><span>이메일<i>주소 준비 중</i></span></div>
+<div class="ways"><a href="tel:010-3494-2402">전화·문자<i>010-3494-2402</i></a><span>대표<i>신병현</i></span></div>
 </div>
-<form id="f" novalidate>
+<div class="apply">
 <h3>무료 숏폼 1편 신청</h3>
-<label for="shop">샵 이름<input id="shop" name="shop" autocomplete="organization" required></label>
-<label for="name">대표님 성함<input id="name" name="name" autocomplete="name" required></label>
-<label for="phone">연락처<input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
-<label for="kind">업종<select id="kind" name="kind"><option>네일</option><option>헤어</option><option>속눈썹·반영구</option><option>피부·에스테틱</option><option>필라테스</option><option>기타</option></select></label>
-<label for="topic">원하는 무료 숏폼 주제<select id="topic" name="topic"><option>매장 풍경</option><option>인터뷰</option><option>대표 소개</option><option>아직 모르겠어요</option></select></label>
-<button class="btn blk" type="submit">무료 숏폼 신청하기</button>
-<p id="msg" role="status"></p>
-</form>
+<p>문자 한 통이면 신청돼요. 문자 버튼을 누르면 적을 내용이 미리 채워져 있어요.</p>
+<a class="btn blk" href="sms:01034942402?&body=%5B%EC%95%84%EC%9D%B4%EC%97%A0CEO%20%EB%AC%B4%EB%A3%8C%20%EC%88%8F%ED%8F%BC%20%EC%8B%A0%EC%B2%AD%5D%0A%EC%83%B5%20%EC%9D%B4%EB%A6%84%3A%20%0A%EB%8C%80%ED%91%9C%EB%8B%98%20%EC%84%B1%ED%95%A8%3A%20%0A%EC%97%85%EC%A2%85%3A%20%0A%EC%9B%90%ED%95%98%EB%8A%94%20%EC%A3%BC%EC%A0%9C%28%EB%A7%A4%EC%9E%A5%20%ED%92%8D%EA%B2%BD/%EC%9D%B8%ED%84%B0%EB%B7%B0/%EB%8C%80%ED%91%9C%20%EC%86%8C%EA%B0%9C%29%3A%20">문자로 신청하기</a>
+<a class="btn line" href="tel:010-3494-2402">전화하기 · 010-3494-2402</a>
+<ul class="need"><li>샵 이름</li><li>대표님 성함</li><li>업종 (헤어·네일·피부 등)</li><li>원하는 주제 (매장 풍경·인터뷰·대표 소개)</li></ul>
+</div>
 </div>
 </div></section>
 
@@ -632,13 +631,6 @@ els.forEach(el=>io.observe(el));
 }else els.forEach(el=>el.classList.add('on'));
 const bar=document.getElementById('bar');
 addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-const f=document.getElementById('f'),m=document.getElementById('msg');
-f.addEventListener('submit',e=>{
-e.preventDefault();
-const miss=['shop','name','phone'].filter(k=>!f.elements[k].value.trim());
-if(miss.length){m.textContent='샵 이름, 성함, 연락처를 모두 적어 주세요.';f.elements[miss[0]].focus();return;}
-m.textContent='시안 페이지라 아직 접수되지 않아요. 홈페이지를 열면 이 폼이 상담 신청으로 연결돼요.';
-});
 }
 </script>
 </body>
